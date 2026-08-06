@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Misión de Energía</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>⚡ Misión de Energía</h1>
+      <p class="subtitle">Recolecta 10 cristales de energía antes de que termine el tiempo.</p>
+
+      <section class="hud" aria-label="Estado del juego">
+        <div class="badge">Energía <span id="score">0</span>/10</div>
+        <div class="badge">Tiempo <span id="time">20</span>s</div>
+      </section>
+
+      <section class="controls">
+        <button id="startBtn">Iniciar misión</button>
+        <button id="resetBtn" class="secondary">Reiniciar</button>
+      </section>
+
+      <p id="message" class="message">Pulsa iniciar para comenzar la misión.</p>
+
+      <section id="gameArea" class="game-area" aria-label="Zona de juego">
+        <button id="target" class="target" type="button" aria-label="Cristal de energía">💎</button>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
