@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gatito en el laberinto</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Encuentra la carta</h1>
+      <p class="subtitle">Guía a la cabecita de gatito hasta el final con las flechas del teclado.</p>
+
+      <div class="game-card">
+        <div id="maze" class="maze"></div>
+        <div id="message" class="message">Usa flechas o WASD para moverte</div>
+        <button id="resetBtn" class="reset-btn">🔄 Reiniciar</button>
+      </div>
+
+      <div id="card" class="card hidden">
+        <div class="card-inner">
+          <h2>Una carta para ti</h2>
+          <p id="cardText">Haz clic en el botón para abrirla.</p>
+          <button id="openCardBtn">Abrir carta</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
